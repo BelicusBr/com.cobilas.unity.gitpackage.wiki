@@ -10,5 +10,6 @@
 - [CheckPlatformID()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-CMDBase#checkplatformid)
 ##### GitManifest
 - [GitManifest](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitManifest#gitmanifest)
+- [GitDependencieItem](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencieItem)
 - [SetExternal()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitManifest#setexternal)
 - [CreateEmpytGitManifest()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitManifest#createempytgitmanifest)
