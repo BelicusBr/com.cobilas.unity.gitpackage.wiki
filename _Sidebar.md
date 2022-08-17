@@ -8,3 +8,7 @@
 - [GetOSCMDCustom()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-CMDBase#getoscmdcustom)
 - [GetAllCMDBase()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-CMDBase#getallcmdbase)
 - [CheckPlatformID()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-CMDBase#checkplatformid)
+##### GitManifest
+- [GitManifest](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitManifest#gitmanifest)
+- [SetExternal()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitManifest#setexternal)
+- [CreateEmpytGitManifest()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitManifest#createempytgitmanifest)
