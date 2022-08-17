@@ -8,4 +8,3 @@
 - [GetOSCMDCustom()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-CMDBase#getoscmdcustom)
 - [GetAllCMDBase()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-CMDBase#getallcmdbase)
 - [CheckPlatformID()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-CMDBase#checkplatformid)
-- [YY](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/blob/main/Documentation~/Git%20Package%20%5BPT-BR%5D.md)
