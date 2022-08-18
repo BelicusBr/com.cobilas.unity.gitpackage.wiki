@@ -46,7 +46,7 @@ Metódo responsavel por atualizar a lista de manifestos.
             searches = Client.SearchAll(true);
         }
 ```
-## SearchRequestUpdate
+## SearchRequestUpdate()
 Esse metódo verifica quais manifestos são externos ou não.
 ```c#
         private void SearchRequestUpdate() {
@@ -63,5 +63,95 @@ Esse metódo verifica quais manifestos são externos ou não.
                     searches = null;
                     Repaint();
                 }
+        }
+```
+## OnGUI()
+```c#
+        private void OnGUI() {
+            GUIStyle WinStyle = new GUIStyle(EditorStyles.toolbar);
+            GUIStyle SubWinStyle = new GUIStyle(EditorStyles.toolbarButton);
+            WinStyle.fixedHeight = SubWinStyle.fixedHeight = 0;
+
+            EditorGUILayout.BeginHorizontal(EditorStyles.toolbar);
+            EditorGUI.BeginDisabledGroup(!SearchRequestCompleted);
+            if (GUILayout.Button("Refresh", EditorStyles.toolbarButton, GUILayout.Width(130f))) {
+                OnDestroy();
+                Refresh();
+            }
+            EditorGUI.EndDisabledGroup();
+            EditorGUILayout.EndHorizontal();
+
+            EditorGUILayout.BeginHorizontal(WinStyle);
+            EditorGUILayout.BeginVertical(WinStyle, GUILayout.Width(160f));
+            scrollView1 = EditorGUILayout.BeginScrollView(scrollView1);
+            for (int I = 0; (I < manifests.Count && SearchRequestCompleted); I++) {
+                content.text = manifests[I].manifest.name;
+                if (GUILayout.Button(content, GUILayout.Width(150f))) {
+                    indexTarget = I;
+                    if (manifests[I].manifest.IsExternal)
+                        versionTemp = manifests[I].manifest.version;
+                    CreateRelatedPackagesList();
+                    CreateGitDependenciesList();
+                }
+            }
+            EditorGUILayout.EndScrollView();
+            EditorGUILayout.EndVertical();
+            GUI.Box(EditorGUILayout.GetControlRect(GUILayout.Width(1f), GUILayout.ExpandHeight(true)), string.Empty, SubWinStyle);
+            EditorGUILayout.BeginVertical(WinStyle);
+            scrollView2 = EditorGUILayout.BeginScrollView(scrollView2);
+            if (manifests.Count > 0 && SearchRequestCompleted) {
+                EditorGUI.BeginChangeCheck();
+                GitManifestItem item = manifests[indexTarget];
+
+                if (item.manifest.relatedPackages == null)
+                    item.manifest.relatedPackages = new List<string>();
+
+                if (item.manifest.relatedPackages.Count == 0) {
+                    if (string.IsNullOrEmpty(item.manifest.version))
+                        item.manifest.version = "1.0.0";
+                    item.manifest.relatedPackages.Add(item.manifest.version);
+                }
+
+                EditorGUI.BeginDisabledGroup(item.manifest.IsExternal);
+                EditorGUILayout.LabelField(string.Format("Path:{0}", item.path));
+                item.manifest.name = EditorGUILayout.TextField(GetGUIContent("Name"), item.manifest.name);
+                item.manifest.version = EditorGUILayout.TextField(GetGUIContent("Version"), item.manifest.version);
+                item.manifest.repository = EditorGUILayout.TextField(GetGUIContent("Repository"), item.manifest.repository);
+
+                EditorGUI.EndDisabledGroup();
+                if (item.manifest.IsExternal) {
+                    string[] tags = item.manifest.relatedPackages.ToArray();
+                    int popupIndex = GetIndexBanch(versionTemp, item.manifest.relatedPackages);
+
+                    versionTemp = tags[EditorGUILayout.Popup(GetGUIContent("Version"), popupIndex, tags)];
+                    EditorGUI.BeginDisabledGroup(versionTemp == item.manifest.version || SearchRequestCompleted);
+                    if (GUILayout.Button(string.Format("Move to version[{0}]", versionTemp), GUILayout.Width(170f)))
+                        GetAllRepos(new GitDependencieItem() {
+                            name = item.manifest.name,
+                            branch = versionTemp,
+                            URL = item.manifest.repository
+                        });
+                    EditorGUI.EndDisabledGroup();
+                } else {
+                    r_relatedPackages.DoLayoutList();
+                    r_gitDependencies.DoLayoutList();
+                    if (EditorGUI.EndChangeCheck()) {
+                        GitManifest.CreateEmpytGitManifest(
+                            Path.GetDirectoryName(manifests[indexTarget].path),
+                            JsonUtility.ToJson(manifests[indexTarget].manifest, true)
+                            , Path.GetFileNameWithoutExtension(manifests[indexTarget].path), false);
+                    }
+                    EditorGUI.BeginDisabledGroup(item.manifest.gitDependencies.Count == 0 || IsCompleted);
+                    if (GUILayout.Button("Get all repos", GUILayout.Width(130f)))
+                        GetAllRepos();
+                    EditorGUI.EndDisabledGroup();
+                }
+
+                AddClient();
+            }
+            EditorGUILayout.EndScrollView();
+            EditorGUILayout.EndVertical();
+            EditorGUILayout.EndHorizontal();
+            EditorGUILayout.LabelField(SearchRequestCompleted ? txt_refreshedList : txt_refreshingList, EditorStyles.boldLabel);
         }
 ```
