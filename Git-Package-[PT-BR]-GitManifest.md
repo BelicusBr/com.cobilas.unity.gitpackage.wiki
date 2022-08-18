@@ -1,5 +1,6 @@
 # GitManifest
-O arquivo .gpack garda nome, versão, repositório-url e outros repositórios como dependência.
+O arquivo .gpack grada nome, versão, repositório-url e outros repositórios como dependência.<br/>
+A classe GitManifest ela representa o arquivo .gpack.
 ## Campos&Propriedades
 #### List[string] relatedPackages
 O lista `relatedPackages` pode ser usada para relatar outras versões de um repositório.<br/>
