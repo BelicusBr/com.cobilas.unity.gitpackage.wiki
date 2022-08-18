@@ -13,3 +13,11 @@
 - [GitDependencieItem](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencieItem)
 - [SetExternal()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitManifest#setexternal)
 - [CreateEmpytGitManifest()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitManifest#createempytgitmanifest)
+##### Partial GitDependencyManagerWin
+- [Campos&Propriedades](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-Git#campospropriedades)
+- [AddClient()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-Git#addclient)
+- [GetAllRepos()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-Git#getallrepos)
+- [RepoCacheExists(GitDependencieItem)](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-Git#repocacheexistsgitdependencieitem)
+- [MoveRepo(GitDependencieItem)](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-Git#moverepogitdependencieitem)
+- [DeleteFolder(string)](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-Git#deletefolderstring)
+- [GetProcess(CMDBase)](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-Git#getprocesscmdbase)
