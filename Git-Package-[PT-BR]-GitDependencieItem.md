@@ -6,7 +6,6 @@ Classe responsavel por gardar repositório-url, branch e nome da dependência.
         public string URL;
         public string name;
         public string branch;
-        [NonSerialized] public string PackageFilePtah;
         [NonSerialized] public TextAsset textAsset;
         [NonSerialized] public GitManifest manifest;
     }
