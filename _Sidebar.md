@@ -14,6 +14,7 @@
 - [SetExternal()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitManifest#setexternal)
 - [CreateEmpytGitManifest()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitManifest#createempytgitmanifest)
 ##### Partial GitDependencyManagerWin
+- [GitAddRequest](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitAddRequest)
 - [Campos&Propriedades](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-Git#campospropriedades)
 - [AddClient()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-Git#addclient)
 - [GetAllRepos()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-Git#getallrepos)
