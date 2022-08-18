@@ -28,3 +28,9 @@
 - [Campos&Propriedades](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-GitManifest#campospropriedades)
 - [GetAllGitManifest()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-GitManifest#getallgitmanifest)
 - [LoadGitDependencieItem(List[GitDependencieItem], List[GitManifestItem])](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-GitManifest#loadgitdependencieitemlistgitdependencieitem-listgitmanifestitem)
+###### GitDependencyManagerWin_OnGUI.cs
+- [Campos&Propriedades](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-OnGUI#campospropriedades)
+- [OnEnable()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-OnGUI#onenable)
+- [OnDestroy()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-OnGUI#ondestroy)
+- [Refresh()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-OnGUI#refresh)
+- [SearchRequestUpdate()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-OnGUI#searchrequestupdate)
