@@ -1,5 +1,5 @@
 # Welcome to the com.cobilas.unity.gitpackage wiki!
-### Infomações
+### information
 - [Git Package [EN US] Installing on unity](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BEN-US%5D-Installing-on-unity)
 - [Git Package [EN US] Classes](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-Classes)
 - [Git Package [EN US] Options](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BEN-US%5D-Instructions)
@@ -15,7 +15,7 @@
 - [Git Package [EN US] GitDependencyManagerWin OnGUI](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BEN-US%5D-GitDependencyManagerWin-OnGUI)
 - [Git Package [EN US] GitDependencyManagerWin GitManifest](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BEN-US%5D-GitDependencyManagerWin-GitManifest)
 # Bem vindo ao com.cobilas.unity.gitpackage wiki!
-### Infomações
+### Informações
 - [Git Package [PT BR] Instalando na unity](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-Instalando-na-unity)
 - [Git Package [PT BR] Classes](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-Classes)
 - [Git Package [PT BR] Opções](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-Instru%C3%A7%C3%B5es)
