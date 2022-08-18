@@ -15,6 +15,7 @@
 - [CreateEmpytGitManifest()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitManifest#createempytgitmanifest)
 #### Partial GitDependencyManagerWin
 - [GitAddRequest](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitAddRequest)
+- [GitManifestItem](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-GitManifestItem)
 ###### GitDependencyManagerWin_Git.cs
 - [Campos&Propriedades](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-Git#campospropriedades)
 - [AddClient()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-Git#addclient)
@@ -23,3 +24,7 @@
 - [MoveRepo(GitDependencieItem)](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-Git#moverepogitdependencieitem)
 - [DeleteFolder(string)](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-Git#deletefolderstring)
 - [GetProcess(CMDBase)](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-Git#getprocesscmdbase)
+###### GitDependencyManagerWin_GitManifest.cs
+- [Campos&Propriedades](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-GitManifest#campospropriedades)
+- [GetAllGitManifest()](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-GitManifest#getallgitmanifest)
+- [LoadGitDependencieItem(List[GitDependencieItem], List[GitManifestItem])](https://github.com/BelicusBr/com.cobilas.unity.gitpackage/wiki/Git-Package-%5BPT-BR%5D-GitDependencyManagerWin-GitManifest#loadgitdependencieitemlistgitdependencieitem-listgitmanifestitem)
